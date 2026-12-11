@@ -1,0 +1,30 @@
+[
+  {
+    "name": "teste",
+    "email": "teste@mail.pt",
+    "password": "teste@mail.pt",
+    "termsAndConditions": true,
+    "role": "teacher"
+  },
+  {
+    "name": "teste2",
+    "email": "teste2@mao.pt",
+    "password": "teste2@mao.pt",
+    "termsAndConditions": true,
+    "role": "student"
+  },
+  {
+    "name": "teste3",
+    "email": "teste3@a.pt",
+    "password": "teste3@a.pt",
+    "termsAndConditions": true,
+    "role": "student"
+  },
+  {
+    "name": "teste4",
+    "email": "teste4@mai.pt",
+    "password": "teste4@mai.pt",
+    "termsAndConditions": true,
+    "role": "student"
+  }
+]
