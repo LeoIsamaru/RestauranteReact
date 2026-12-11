@@ -1,30 +1,23 @@
 [
   {
-    "name": "teste",
-    "email": "teste@mail.pt",
-    "password": "teste@mail.pt",
+    "name": "owner",
+    "email": "owner@mail.pt",
+    "password": "owner@mail.pt",
     "termsAndConditions": true,
-    "role": "teacher"
+    "role": "owner"
   },
   {
-    "name": "teste2",
-    "email": "teste2@mao.pt",
-    "password": "teste2@mao.pt",
+    "name": "consumer",
+    "email": "consumer@mail.pt",
+    "password": "consumer@mail.pt",
     "termsAndConditions": true,
-    "role": "student"
+    "role": "consumer"
   },
   {
-    "name": "teste3",
-    "email": "teste3@a.pt",
-    "password": "teste3@a.pt",
+    "name": "kitchenstaff",
+    "email": "kitchenstaff@mail.pt",
+    "password": "kitchenstaff@mail.pt",
     "termsAndConditions": true,
-    "role": "student"
-  },
-  {
-    "name": "teste4",
-    "email": "teste4@mai.pt",
-    "password": "teste4@mai.pt",
-    "termsAndConditions": true,
-    "role": "student"
+    "role": "kitchenstaff"
   }
 ]
