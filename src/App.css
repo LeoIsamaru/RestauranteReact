@@ -1,4 +1,256 @@
-.counter {
+/* O @import tem de ser a PRIMEIRA linha do ficheiro, senão é ignorado */
+@import url("https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@400;500;700&display=swap");
+
+/* ==========================================================
+   Restaurante Anime – index.css
+   Elementos: base, shell, navbar, cards dos pratos, footer
+   ========================================================== */
+
+:root {
+  --sakura: #ff8fab;
+  --sakura-soft: #ffe5ec;
+  --indigo: #2b2d5b;
+  --indigo-dark: #1a1b3a;
+  --gold: #ffb703;
+  --cream: #fff8f0;
+  --ink: #2a2a3c;
+  --radius: 1.25rem;
+  --shadow: 0 .5rem 1.5rem rgba(43, 45, 91, .15);
+  --font-title: "Mochiy Pop One", "Zen Maru Gothic", sans-serif;
+  --font-body: "Zen Maru Gothic", system-ui, sans-serif;
+}
+
+/* ---------- Base (substitui os estilos por defeito do Vite) ---------- */
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--ink);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-title);
+  letter-spacing: .02em;
+}
+
+/* ---------- Shell: footer sempre no fundo da página ---------- */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.app-main {
+  flex: 1;
+  padding: 2.5rem 0;
+}
+
+/* ---------- Títulos de secção ---------- */
+.section-title {
+  text-align: center;
+  color: var(--indigo);
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  margin-bottom: 1.5rem;
+}
+.section-title::after {
+  content: "";
+  display: block;
+  width: 5rem;
+  height: .3rem;
+  margin: .7rem auto 0;
+  background: linear-gradient(90deg, var(--sakura), var(--gold));
+  border-radius: 1rem;
+}
+
+/* ==========================================================
+   NAVBAR
+   ========================================================== */
+.site-navbar {
+  background: var(--indigo-dark);
+  border-bottom: 4px solid var(--sakura);
+  padding-block: .6rem;
+}
+.site-navbar .navbar-brand {
+  font-family: var(--font-title);
+  color: var(--sakura);
+  font-size: 1.4rem;
+}
+.site-navbar .navbar-brand:hover {
+  color: var(--gold);
+}
+.site-navbar .nav-link {
+  color: #fff;
+  font-weight: 500;
+  padding: .5rem 1rem;
+  border-radius: 50rem;
+  transition: background .2s, color .2s;
+}
+.site-navbar .nav-link:hover {
+  color: var(--gold);
+}
+/* NavLink do react-router põe a classe "active" na rota atual */
+.site-navbar .nav-link.active {
+  background: var(--sakura);
+  color: var(--indigo-dark);
+  font-weight: 700;
+}
+
+/* Utilizador autenticado: nome + role + botão sair */
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  color: #fff;
+}
+.nav-user .user-name {
+  font-weight: 700;
+}
+.nav-user .user-role {
+  background: var(--gold);
+  color: var(--indigo-dark);
+  font-size: .75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: .15rem .7rem;
+  border-radius: 50rem;
+}
+.btn-logout {
+  border: 2px solid var(--sakura);
+  color: var(--sakura);
+  background: transparent;
+  border-radius: 50rem;
+  padding: .3rem 1rem;
+  font-weight: 700;
+  transition: background .2s, color .2s;
+}
+.btn-logout:hover {
+  background: var(--sakura);
+  color: var(--indigo-dark);
+}
+
+@media (max-width: 991.98px) {
+  .nav-user {
+    padding-top: .75rem;
+    margin-top: .5rem;
+    border-top: 1px solid rgba(255, 255, 255, .15);
+  }
+}
+
+/* ==========================================================
+   CARDS DOS PRATOS
+   ========================================================== */
+.dish-card {
+  position: relative;
+  height: 100%;
+  border: 3px solid transparent;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #fff;
+  box-shadow: var(--shadow);
+  transition: transform .25s, box-shadow .25s, border-color .2s;
+}
+
+.dish-card .dish-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+/* Quando o prato não tem imagem (dados vêm da API só com texto) */
+.dish-card .dish-img-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  font-size: 3rem;
+  background: linear-gradient(135deg, var(--sakura-soft), #fff1c9);
+}
+
+.dish-card .card-body {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+}
+.dish-card .dish-name {
+  font-size: 1.15rem;
+  color: var(--indigo);
+  margin-bottom: .5rem;
+}
+.dish-card .dish-desc {
+  flex-grow: 1;
+  font-size: .95rem;
+  color: #55556e;
+}
+
+/* Etiqueta da categoria */
+.dish-category {
+  align-self: flex-start;
+  font-size: .72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  padding: .2rem .75rem;
+  border-radius: 50rem;
+  margin-bottom: .6rem;
+  color: #fff;
+}
+.dish-category.entrada    { background: #2a9d8f; }
+.dish-category.principal  { background: var(--indigo); }
+.dish-category.sobremesa  { background: var(--sakura); color: var(--indigo-dark); }
+
+/* Cards que o consumidor pode escolher */
+.dish-card.selectable {
+  cursor: pointer;
+}
+.dish-card.selectable:hover {
+  transform: translateY(-.35rem);
+  box-shadow: 0 1rem 2rem rgba(43, 45, 91, .25);
+}
+.dish-card.selected {
+  border-color: var(--sakura);
+  background: var(--sakura-soft);
+}
+.dish-card.selected::after {
+  content: "✓";
+  position: absolute;
+  top: .75rem;
+  right: .75rem;
+  width: 2rem;
+  height: 2rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sakura);
+  color: var(--indigo-dark);
+  font-weight: 700;
+  box-shadow: 0 .25rem .5rem rgba(0, 0, 0, .25);
+}
+
+/* ==========================================================
+   FOOTER
+   ========================================================== */
+.site-footer {
+  background: var(--indigo-dark);
+  color: #cfd0e6;
+  border-top: 4px solid var(--sakura);
+  padding: 1.5rem 0;
+  text-align: center;
+  font-size: .9rem;
+}
+.site-footer a {
+  color: var(--sakura);
+  text-decoration: none;
+}
+.site-footer a:hover {
+  color: var(--gold);
+}
+.site-footer .footer-brand {
+  font-family: var(--font-title);
+  color: var(--sakura);
+}
+
+
+
+/* ORIGINAL APP.CSS */
+/* .counter {
   font-size: 16px;
   padding: 5px 10px;
   border-radius: 5px;
@@ -181,4 +433,4 @@
     right: 0;
     border-right-color: var(--border);
   }
-}
+} */
