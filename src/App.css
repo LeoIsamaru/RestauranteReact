@@ -94,6 +94,32 @@ h1, h2, h3, h4 {
   font-weight: 700;
 }
 
+
+/* Cartões da página do Gestor */
+
+.owner-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+@media (max-width: 767.98px) {
+  .owner-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.owner-card {
+  background-color: var(--indigo);
+  color: #fff;
+  border: 1px solid rgba(255, 143, 171, 0.35);
+}
+.owner-card .form-control,
+.owner-card .form-select,
+.owner-card .form-select option {
+  background-color: #fff;
+  color: var(--ink);
+}
+
 /* Utilizador autenticado: nome + role + botão sair */
 .nav-user {
   display: flex;
@@ -159,7 +185,7 @@ h1, h2, h3, h4 {
   width: 100%;
   aspect-ratio: 4 / 3;
   display: grid;
-  place-items: center;
+  /* food-items: center; */
   font-size: 3rem;
   background: linear-gradient(135deg, var(--sakura-soft), #fff1c9);
 }
@@ -216,7 +242,7 @@ h1, h2, h3, h4 {
   width: 2rem;
   height: 2rem;
   display: grid;
-  place-items: center;
+  /* food-items: center; */
   border-radius: 50%;
   background: var(--sakura);
   color: var(--indigo-dark);
@@ -312,8 +338,8 @@ h1, h2, h3, h4 {
   display: flex;
   flex-direction: column;
   gap: 25px;
-  place-content: center;
-  place-items: center;
+  food-content: center;
+  food-items: center;
   flex-grow: 1;
 
   @media (max-width: 1024px) {

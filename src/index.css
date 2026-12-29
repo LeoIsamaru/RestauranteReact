@@ -159,7 +159,7 @@ h1, h2, h3, h4 {
   width: 100%;
   aspect-ratio: 4 / 3;
   display: grid;
-  place-items: center;
+  food-items: center;
   font-size: 3rem;
   background: linear-gradient(135deg, var(--sakura-soft), #fff1c9);
 }
@@ -216,7 +216,7 @@ h1, h2, h3, h4 {
   width: 2rem;
   height: 2rem;
   display: grid;
-  place-items: center;
+  food-items: center;
   border-radius: 50%;
   background: var(--sakura);
   color: var(--indigo-dark);

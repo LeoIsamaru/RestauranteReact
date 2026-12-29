@@ -1,17 +1,3 @@
-// import { Outlet } from "react-router-dom";
-
-// // elementos a expandir para todas as rotas
-// export default function FrontOffice(){
-
-//     return <>
-//     <p>Menu</p>
-
-//         <Outlet/> 
-
-//     <p>Rodapé</p>
-//     </>
-// }
-
 import { useContext } from "react";
 import { Outlet, NavLink } from "react-router-dom";
 import { Navbar, Nav, Container } from "react-bootstrap";
@@ -37,12 +23,14 @@ export default function FrontOffice() {
               {user?.role === "owner" && (
                 <Nav.Link as={NavLink} to="/owner">Gestão</Nav.Link>
               )}
-              <Nav.Link as={NavLink} to="/kitchen">Cozinha</Nav.Link>
+              {user?.role === "kitchenstaff" || user?.role === "owner" && (
+                <Nav.Link as={NavLink} to="/kitchen">Cozinha</Nav.Link>
+              )}
             </Nav>
 
             {user ? (
               <div className="nav-user">
-                <span className="user-name">{user.name}</span>
+                <span className="user-name">Olá {user.name}!</span>
                 <span className="user-role">{user.role}</span>
                 <button className="btn-logout" onClick={logout}>Sair</button>
               </div>

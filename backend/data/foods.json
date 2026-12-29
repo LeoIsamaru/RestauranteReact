@@ -1,0 +1,31 @@
+[{
+    "id": "f1",
+    "title": "Gyoza de Porco",
+    "category": "Entradas",
+    "price": 5.5,
+    "image":{
+        "src":"no_photo_15484675.png",
+        "alt": "Gyoza de Porco"
+        }
+    },
+    {
+    "id": "f2",
+    "title": "Ramen Tonkotsu",
+    "category": "principal",
+    "price": 12.9,
+    "image": {
+        "src": "no_photo_15484675.png",
+        "alt": "Ramen Tonkotsu"
+    }
+    },
+    {
+    "id": "f3",
+    "title": "Mochi de Matcha",
+    "category": "sobremesa",
+    "price": 4.0,
+    "image": {
+        "src": "no_photo_15484675.png",
+        "alt": "Mochi de Matcha"
+    }
+    }
+]

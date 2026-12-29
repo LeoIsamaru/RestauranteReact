@@ -14,16 +14,16 @@ app.use((req, res, next) => {
   next();
 });
 
-app.get("/places", async (req, res) => {
-  const fileContent = await fs.readFile("./data/places.json");
-  const placesData = JSON.parse(fileContent);
-  res.status(200).json({ places: placesData });
+app.get("/foods", async (req, res) => {
+  const fileContent = await fs.readFile("./data/foods.json");
+  const foodsData = JSON.parse(fileContent);
+  res.status(200).json({ foods: foodsData });
 });
 
-app.get("/user-places", async (req, res) => {
-  const fileContent = await fs.readFile("./data/user-places.json");
-  const places = JSON.parse(fileContent);
-  res.status(200).json({ places });
+app.get("/user-foods", async (req, res) => {
+  const fileContent = await fs.readFile("./data/user-foods.json");
+  const foods = JSON.parse(fileContent);
+  res.status(200).json({ foods });
 });
 
 app.get("/users", async (req, res) => {
@@ -32,10 +32,10 @@ app.get("/users", async (req, res) => {
   res.status(200).json({ users });
 });
 
-app.put("/user-places", async (req, res) => {
-  const places = req.body.places;
-  await fs.writeFile("./data/user-places.json", JSON.stringify(places));
-  res.status(200).json({ message: "User places updated!" });
+app.put("/user-foods", async (req, res) => {
+  const foods = req.body.foods;
+  await fs.writeFile("./data/user-foods.json", JSON.stringify(foods));
+  res.status(200).json({ message: "User foods updated!" });
 });
 
 // rota de registo
@@ -75,24 +75,25 @@ app.post("/login", async (req, res) => {
   res.json(AuthUser);
 });
 
-// Adicionar place
-app.post("/create-place", async (req, res) => {
+// Adicionar food
+app.post("/create-food", async (req, res) => {
   try {
-    const newPlace = req.body;
+    const newFood = req.body;
+    const price = Number(newFood.price);
 
-    if (!newPlace.id || !newPlace.title) {
-      return res.status(400).json({ message: "Dados em falta" });
+    if (!newFood.id || !newFood.title || newFood.price === undefined || Number.isNaN(price) || price < 0) {
+      return res.status(400).json({ message: "Dados em falta ou inválidos" });
     }
 
-    const fileContent = await fs.readFile("./data/places.json");
-    const places = JSON.parse(fileContent);
+    const fileContent = await fs.readFile("./data/foods.json");
+    const foods = JSON.parse(fileContent);
 
-    places.push(newPlace);
+      foods.push({ ...newFood, price });
 
-    await fs.writeFile("./data/places.json", JSON.stringify(places, null, 2));
-    res.status(200).json({ message: "Local adicionado!" });
+    await fs.writeFile("./data/foods.json", JSON.stringify(foods, null, 2));
+    res.status(200).json({ message: "Prato adicionado!" });
   } catch (err) {
-    res.status(500).json({ message: "Erro ao guardar o local" });
+    res.status(500).json({ message: "Erro ao guardar o prato!" });
   }
 });
 
@@ -106,6 +107,6 @@ app.use((req, res, next) => {
 });
 
 app.listen(3000, () => {
-  console.log("Server running on http://localhost:3000/places");
+  console.log("Server running on http://localhost:3000/foods");
 });
 

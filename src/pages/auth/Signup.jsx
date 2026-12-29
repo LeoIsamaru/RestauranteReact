@@ -33,14 +33,14 @@ email: formData.get("email"),
 password: formData.get("password"),
 termsAndConditions: true,
 // se o user que está a criar o novo user é owner, então pode escolher o role do novo user, senão é sempre consumidor
-role: isOwner ? formData.get("role") : "consumidor",
+role: isOwner ? formData.get("role") : "consumer",
 };
 
   try{
     const response = await fetch("http://localhost:3000/signup", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(user),
+      body: JSON.stringify(newUser),
     });
 
     if(!response.ok) {
@@ -101,10 +101,10 @@ role: isOwner ? formData.get("role") : "consumidor",
         {isOwner && (
           <div className="mb-3">
             <label htmlFor="role" className="form-label">Cargo</label>
-            <select name="role" id="role" className="form-select" defaultValue="cozinha">
-              <option value="cozinha">Cozinheiro</option>
-              <option value="mesa">Empregado de mesa</option>
-              <option value="escritorio">Pessoal de escritório</option>
+            <select name="role" id="role" className="form-select" defaultValue="kitchenstaff">
+              <option value="kitchenstaff">Cozinheiro</option>
+              <option value="floorstaff">Empregado de mesa</option>
+              <option value="office">Pessoal de escritório</option>
             </select>
           </div>
         )}

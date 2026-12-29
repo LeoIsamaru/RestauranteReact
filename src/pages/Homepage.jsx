@@ -15,25 +15,37 @@ console.log(message);
         {message && <div>{message}</div>}
 
         <h6>As minhas funcionalidades</h6>
-        {/* <Link to="/content">Conteúdo</Link> <br /> */}
-
 
         {/* Criar novos users do restaurante (apenas para owner):        */}
         <Link to="/registo">Registo</Link><br/>
-
-
         
+        {/* Pagina Consumer menu (apenas para consumer) */}
+        {user?.role === "consumer" && (
+            <>
+                <Link to="/menu">Menu - Consumer</Link> <br/>
+            </>       
+        )}
 
-        {/* Pagina Ementa menu */}
-        <Link to="/menu">Menu - Consumer</Link> <br/>
+
+        {/* Pagina geral (apenas para owner): */}
+        {user?.role === "owner" && (
+          <>
+            <Link to="/owner">Gestão de Menu - Gestor</Link> <br/>
+          </>
+        )}
 
 
-        {/* Editar menu geral (apenas para owner): */}
-        <Link to="/menu-edit">Editar Menu - Owner</Link> <br/>
+        {/* Pagina Cozinha (para kitchenstaff ou owner): */}
+        {(user?.role === "kitchenstaff" || user?.role === "owner") && (
+          <>
+            <Link to="/kitchen">Cozinha - Kitchen Staff</Link> <br/>
+          </>
+        )}
+
+
+
 
         {/* Quando o owner faz login */}
-
-
         {!user ? (
         <div>
             <Link to="/login">Login - Owner/Staff</Link> <br />
@@ -41,18 +53,13 @@ console.log(message);
         ) : (
             <div>
         <button onClick={logout}>Logout</button>
-        {user.role == 'owner' &&
+        {/* {user.role == 'owner' &&
             <div>
                 <Link to="/content">Conteúdo</Link> <br />
             </div>
-        }
+        } */}
             </div>  
     )}
-
-
-
-        {/* <Link to="/value@path">nome</Link> <br /> */}
-
 
     </div>)
 }

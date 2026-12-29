@@ -1,5 +1,5 @@
 export async function updateMenu(ownerMenu) {
-  const response = await fetch("http://localhost:3000/menu", {
+  const response = await fetch("http://localhost:3000/user-foods", {
     method: "PUT",
     body: JSON.stringify({ foods:  ownerMenu}),
     headers: {

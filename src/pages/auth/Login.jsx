@@ -28,10 +28,16 @@ export default function LoginPage() {
 }
 
     return (
-    <form onSubmit={handleSubmit}>
-        <input type="email" name="email" placeholder="Email" required />
-        <input type="password" name="password" placeholder="Password" required />
-    <button type="submit">Entrar</button>
-    </form>
-);
+        <>
+            <form onSubmit={handleSubmit}>
+                <input type="email" name="email" placeholder="Email" required />
+                <input type="password" name="password" placeholder="Password" required />
+                <button type="submit">Entrar</button>
+            </form>
+            {/* Logins para copy/paste durante testes */}
+            <p>owner@mail.pt</p>
+            <p>consumer@mail.pt</p>
+            <p>kitchenstaff@mail.pt</p>
+        </>
+    );
 }

@@ -5,4 +5,12 @@ import { useState } from "react";
 import { useAuth } from "../contexts/AuthContext";
 
 export default function Kitchen() {
-    const { user } = useAuth(); }
+    const { user } = useAuth();
+        return (
+        <div>
+            <h1>Cozinha</h1>
+            <p>Bem-vindo, {user?.name}!</p>
+            <p>Lista de pedidos e atualização de estado a implementar.</p>
+        </div>
+    );
+}

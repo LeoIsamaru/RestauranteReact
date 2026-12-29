@@ -47,5 +47,8 @@ export default function Login({children, functionForClick}) {
       </p>
     </div>
   );
+
+      <div>owner@mail.pt</div>
+
 }
  

@@ -10,6 +10,9 @@ import Signup from "./pages/auth/Signup";
 import { AuthProvider } from "./contexts/AuthContext";
 import LoginPage from "./pages/auth/Login";
 import ProtectedRoute from "./components/layouts/ProtectedRoute";
+import Owner from "./pages/Owner";
+import Consumer from "./pages/Consumer";
+import Kitchen from "./pages/Kitchen";
 // #####################################################################
 // Gerir as rotas
 
@@ -17,40 +20,28 @@ const routes = createBrowserRouter([
   { path: "/", 
     errorElement: <ErrorPage/>,
     element: <FrontOffice/>,
-    children: [
+    children:[ 
       { path: "/", element: <Homepage /> },
 
-// logado com role owner
-      // {
-      //   element: <ProtectedRoute allowedRoles={["owner"]} />,
-      //   children: [{ path: "/content", element: <Owner/> }],
-      // },
-      // { path: "/content", element: <ContentPage /> },
+      {
+        element: <ProtectedRoute allowedRoles={["owner"]}/>,
+        children: [{path: "/owner", element: <Owner/>}],
+      },
 
-      // courses apenas visivel para users com login feito
-      // {
-      //   element: <ProtectedRoute />,
-      //   children: [{ path: "/courses", element: <CoursesList /> }],
-      // },
+      {
+        element: <ProtectedRoute allowedRoles={["consumer"]}/>,
+        children: [{path: "/consumer", element: <Consumer/>}],
+      },
+
+      {
+        elemnt: <ProtectedRoute allowedRoles={["kitchenstaff", "owner"]}/>,
+        children: [{path: "/kitchen", element: <Kitchen/>}],
+      },
 
       // {path:"/courses", element: <CoursesList/>},
       {path:'/registo', element: <Signup/>},
       {path:'/login', element: <LoginPage/>},
       { path: "/nao-autorizado", element: <LoginPage/> },
-
-
-
-
-
-
-      // path antigo abaixo
-      // {path:'/xmasgifts-detail/:comprador', element: <XmasGiftsDetails/>}
-
-
-      // {path:'/newtouse', element: <new Page/>}
-      // {path:'/lessons', element: <LessonsPage/>}
-
-
   ]}
 ]);
 // #####################################################################
