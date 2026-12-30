@@ -14,14 +14,14 @@ export const AuthProvider = ({ children }) => {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(credentials),
       });
-      if (!response.ok) return false; // 422 = credenciais inválidas
+      if (!response.ok) return null; // 422 = credenciais inválidas
  
       const data = await response.json(); // { name, role }
       setUser(data);
       localStorage.setItem("user",JSON.stringify(data));
-      return true;
+      return data;
     } catch {
-      return false;
+      return null;
     }
   };
 

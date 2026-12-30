@@ -14,12 +14,16 @@ export default function LoginPage() {
     const formData = new FormData(event.target);
     const { email, password } = Object.fromEntries(formData.entries());
     
-    const success = await login({ email, password });
+    const loggedUser = await login({ email, password });
 
 
 
-    if (success) {
-        navigate("/");
+    // redirecionamentos após o login, conforme o tipo de user
+    if (loggedUser){
+        if (loggedUser.role === "owner") {navigate("/owner");}
+        else if (loggedUser.role === "consumer") {navigate("/consumer");}
+        else if (loggedUser.role === "kitchenstaff") {navigate("/kitchen");}
+        else {navigate("/");}
     } else {
         alert("User com dados inválidos!");
     }

@@ -10,7 +10,9 @@ export default function Consumer() {
     const [availableFoods,setAvailableFoods]=useState([]);
     const [userFoods, setUserFoods]=useState([]);
 
-        useEffect(() => {
+    useEffect(() => {
+        if (user?.role !== "consumer") return;
+
         async function fetchFoods() {
             let response;
             try {
@@ -34,7 +36,7 @@ export default function Consumer() {
             setAvailableFoods(foods || []);
         }
         fetchFoods();
-    }, []);
+    }, [user?.role]);
 
 
 //////////////////////////////////////////////////////////////////////////////
@@ -61,7 +63,9 @@ export default function Consumer() {
 //////////////////////////////////////////////////////////////////////////////
 
 
-    if (user?.role !== 'consumer') {
+
+// Apenas clientes têm acesso a esta pagina. 
+    if (user?.role !== "consumer") {
         return <div>Acesso restrito apenas ao consumidor.</div>;
     }
 

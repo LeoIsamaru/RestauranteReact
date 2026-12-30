@@ -6,6 +6,13 @@ import { useAuth } from "../contexts/AuthContext";
 
 export default function Kitchen() {
     const { user } = useAuth();
+
+    // Apenas os cozinheiros têm acesso a esta pagina. Para outros mostra a mensagem
+    if (user?.role !== "kitchenstaff") {
+        return <div>Acesso restrito aos cozinheiros.</div>;
+    }
+
+
         return (
         <div>
             <h1>Cozinha</h1>

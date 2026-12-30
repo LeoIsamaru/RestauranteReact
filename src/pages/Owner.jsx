@@ -10,6 +10,7 @@ export default function Owner() {
     const [message, setMessage] = useState("");
     const [error, setError] = useState("");
 
+    // Apenas o dono tem acesso a esta pagina. Para outros mostra a mensagem
     if (user?.role !== "owner") {
         return <div>Acesso restrito apenas ao gestor do restaurante.</div>;
     }
@@ -158,11 +159,11 @@ export default function Owner() {
                     </div>{" "}
                 </div>
 
-                {/* Cartão de novas funcionalidades */}
+                {/* Cartão de com os pedidos atuais  */}
                 <div className="card owner-card shadow-sm h-100">
                     <div className="card-body">
                         <h5 className="card-title mb-3">
-                            Outras funcionalidades a adicionar
+                            Estado dos pedidos atuais
                         </h5>
                         <p className="mb-0">
                             Espaço reservado para futuras funcionalidades do
@@ -170,8 +171,21 @@ export default function Owner() {
                         </p>
                     </div>
                 </div>
-                
-                {/* outro cartão */}
+
+                {/* Cartão dos últimos pedidos concluidos */}
+                <div className="card owner-card shadow-sm h-100">
+                    <div className="card-body">
+                        <h5 className="card-title mb-3">
+                            Últimos pedidos concluídos
+                        </h5>
+                        <p className="mb-0">
+                            Espaço reservado para futuras funcionalidades do
+                            gestor.
+                        </p>
+                    </div>
+                </div>
+
+                {/* Cartão de novas funcionalidades */}
                 <div className="card owner-card shadow-sm h-100">
                     <div className="card-body">
                         <h5 className="card-title mb-3">
@@ -183,6 +197,7 @@ export default function Owner() {
                         </p>
                     </div>
                 </div>
+
             </div>
         </div>
     );

@@ -19,10 +19,11 @@ console.log(message);
         {/* Criar novos users do restaurante (apenas para owner):        */}
         <Link to="/registo">Registo</Link><br/>
         
+        
         {/* Pagina Consumer menu (apenas para consumer) */}
         {user?.role === "consumer" && (
             <>
-                <Link to="/menu">Menu - Consumer</Link> <br/>
+                <Link to="/consumer">Menu - Consumer</Link> <br/>
             </>       
         )}
 
@@ -48,7 +49,7 @@ console.log(message);
         {/* Quando o owner faz login */}
         {!user ? (
         <div>
-            <Link to="/login">Login - Owner/Staff</Link> <br />
+            <Link to="/owner">Login - Owner/Staff</Link> <br />
         </div>
         ) : (
             <div>
