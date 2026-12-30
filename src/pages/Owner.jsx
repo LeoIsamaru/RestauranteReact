@@ -47,13 +47,26 @@ export default function Owner() {
             },
         };
 
+        let responseMessage;
+        let submissionError;
+        let failed = false;
+
         try {
-            const responseMessage = await addFood(newFood);
-            setMessage(responseMessage || "Prato adicionado com sucesso!");
-            event.target.reset();
+            responseMessage = await addFood(newFood);
         } catch (err) {
-            setError(err.message || "Erro ao adicionar prato.");
+            submissionError = err;
+            failed = true;
         }
+
+        if (failed) {
+            setError(
+                submissionError?.message || "Erro ao adicionar prato.",
+            );
+            return;
+        }
+
+        setMessage(responseMessage || "Prato adicionado com sucesso!");
+        event.target.reset();
     }
 
     return (
@@ -157,7 +170,9 @@ export default function Owner() {
                         </p>
                     </div>
                 </div>
-                                <div className="card owner-card shadow-sm h-100">
+                
+                {/* outro cartão */}
+                <div className="card owner-card shadow-sm h-100">
                     <div className="card-body">
                         <h5 className="card-title mb-3">
                             Outras funcionalidades a adicionar 2
