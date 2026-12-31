@@ -34,7 +34,7 @@ const routes = createBrowserRouter([
       },
 
       {
-        elemnt: <ProtectedRoute allowedRoles={["kitchenstaff", "owner"]}/>,
+        element: <ProtectedRoute allowedRoles={["kitchenstaff", "owner"]}/>,
         children: [{path: "/kitchen", element: <Kitchen/>}],
       },
 

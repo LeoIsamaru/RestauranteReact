@@ -1,14 +1,25 @@
 // Página para gestor do restaurante: Deve haver uma página destinada ao gestor do restauranre onde este insere na api 3 campos: entradas, prato principal, sobremesas.
 // A rota para acesso deve estar protegida ao role gestor.
 
-import { useState } from "react";
+import { useEffect,useState } from "react";
 import { useAuth } from "../contexts/AuthContext";
-import { addFood } from "../http";
+import { addFood, fetchOrders } from "../http";
 
 export default function Owner() {
     const { user } = useAuth();
     const [message, setMessage] = useState("");
     const [error, setError] = useState("");
+    const [orders, setOrders] = useState([]);
+
+    useEffect(() => {
+        if (user?.role !== "owner") return;
+        fetchOrders()
+            .then(setOrders)
+            .catch(() => setOrders([]));
+    }, [user?.role]);
+
+    const activeOrders = orders.filter((order) => order.status !== "entregue");
+    const completedOrders = orders.filter((order) => order.status === "entregue");
 
     // Apenas o dono tem acesso a esta pagina. Para outros mostra a mensagem
     if (user?.role !== "owner") {
@@ -165,10 +176,26 @@ export default function Owner() {
                         <h5 className="card-title mb-3">
                             Estado dos pedidos atuais
                         </h5>
-                        <p className="mb-0">
-                            Espaço reservado para futuras funcionalidades do
-                            gestor.
-                        </p>
+                        {activeOrders.length === 0 ? (
+                            <p className="mb-0">Sem pedidos em aberto.</p>
+                        ) : (
+                            <ul className="list-unstyled mb-0">
+                                {activeOrders.map((order) => (
+                                    <li key={order.id} className="mb-2 pb-2 border-bottom border-secondary">
+                                        <div className="d-flex justify-content-between align-items-center">
+                                            <strong>{order.customerName}</strong>
+                                            <span className="badge bg-warning text-dark text-uppercase">
+                                                {order.status}
+                                            </span>
+                                        </div>
+                                        <small>
+                                            {order.items.map((item) => item.title).join(", ")} —{" "}
+                                            {Number(order.total || 0).toFixed(2)} €
+                                        </small>
+                                    </li>
+                                ))}
+                            </ul>
+                        )}
                     </div>
                 </div>
 
@@ -178,10 +205,27 @@ export default function Owner() {
                         <h5 className="card-title mb-3">
                             Últimos pedidos concluídos
                         </h5>
-                        <p className="mb-0">
-                            Espaço reservado para futuras funcionalidades do
-                            gestor.
-                        </p>
+                        {completedOrders.length === 0 ? (
+                            <p className="mb-0">Ainda não existem pedidos concluídos.</p>
+                        ) : (
+                            <ul className="list-unstyled mb-0">
+                                {completedOrders.map((order) => (
+                                    <li key={order.id} className="mb-2 pb-2 border-bottom border-secondary">
+                                        <div className="d-flex justify-content-between align-items-center">
+                                            <strong>{order.customerName}</strong>
+                                            <span className="badge bg-success text-uppercase">
+                                                {order.status}
+                                            </span>
+                                        </div>
+                                        <small>
+                                            {order.items.map((item) => item.title).join(", ")} —{" "}
+                                            {Number(order.total || 0).toFixed(2)} €
+                                        </small>
+                                    </li>
+                                ))}
+                            </ul>
+                        )}
+
                     </div>
                 </div>
 

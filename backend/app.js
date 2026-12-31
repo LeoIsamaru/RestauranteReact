@@ -98,6 +98,68 @@ app.post("/create-food", async (req, res) => {
 });
 
 
+// Listar pedidos (Cozinha e Gestor)
+app.get("/orders", async (req, res) => {
+  try {
+    const fileContent = await fs.readFile("./data/orders.json");
+    const orders = JSON.parse(fileContent);
+    res.status(200).json({ orders });
+  } catch (err) {
+    res.status(500).json({ message: "Erro ao carregar pedidos." });
+  }
+});
+
+
+// Criar pedido (Consumidor)
+app.post("/orders", async (req, res) => {
+  try {
+    const { customerName, items, total } = req.body;
+    if (!customerName || !Array.isArray(items) || items.length === 0) {
+      return res.status(400).json({ message: "Selecione pelo menos um prato para efetuar o pedido." });
+    }
+    const fileContent = await fs.readFile("./data/orders.json");
+    const orders = JSON.parse(fileContent);
+    const newOrder = {
+      id: `ord-${Date.now()}`,
+      customerName,
+      items,
+      total: Number(total) || 0,
+      status: "pendente",
+      createdAt: new Date().toISOString(),
+    };
+    orders.push(newOrder);
+    await fs.writeFile("./data/orders.json", JSON.stringify(orders, null, 2));
+    res.status(201).json({ message: "Pedido efetuado com sucesso!", order: newOrder });
+  } catch (err) {
+    res.status(500).json({ message: "Erro ao registar pedido." });
+  }
+});
+
+
+// Atualizar estado do pedido (Cozinha)
+app.put("/orders/:id", async (req, res) => {
+  try {
+    const { id } = req.params;
+    const { status } = req.body;
+    const validStatuses = ["pendente", "em confecção", "entregue"];
+    if (!validStatuses.includes(status)) {
+      return res.status(400).json({ message: "Estado inválido." });
+    }
+    const fileContent = await fs.readFile("./data/orders.json");
+    const orders = JSON.parse(fileContent);
+    const index = orders.findIndex((order) => order.id === id);
+    if (index === -1) {
+      return res.status(404).json({ message: "Pedido não encontrado." });
+    }
+    orders[index] = { ...orders[index], status };
+    await fs.writeFile("./data/orders.json", JSON.stringify(orders, null, 2));
+    res.status(200).json({ message: "Estado do pedido atualizado!", order: orders[index] });
+  } catch (err) {
+    res.status(500).json({ message: "Erro ao atualizar estado do pedido." });
+  }
+});
+
+
 // 404
 app.use((req, res, next) => {
   if (req.method === "OPTIONS") {

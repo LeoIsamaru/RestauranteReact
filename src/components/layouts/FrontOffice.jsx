@@ -23,7 +23,7 @@ export default function FrontOffice() {
               {user?.role === "owner" && (
                 <Nav.Link as={NavLink} to="/owner">Gestão</Nav.Link>
               )}
-              {user?.role === "kitchenstaff" || user?.role === "owner" && (
+              {(user?.role === "kitchenstaff" || user?.role === "owner") && (
                 <Nav.Link as={NavLink} to="/kitchen">Cozinha</Nav.Link>
               )}
             </Nav>
