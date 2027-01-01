@@ -1,1 +1,709 @@
-[]
+[
+  {
+    "id": "ord-1798821561074",
+    "customerName": "consumer",
+    "items": [
+      {
+        "id": "f10",
+        "title": "Mochi de Matcha",
+        "category": "sobremesa",
+        "price": 4,
+        "image": {
+          "src": "no_photo_15484675.png",
+          "alt": "Mochi de Matcha"
+        }
+      },
+      {
+        "id": "f8",
+        "title": "Hot Pot",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_hot_pot.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f3",
+        "title": "Ganko",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_ganko.jpg",
+          "alt": "Ganko"
+        }
+      }
+    ],
+    "total": 18.4,
+    "status": "entregue",
+    "createdAt": "2027-01-01T16:39:21.074Z"
+  },
+  {
+    "id": "ord-1798821779482",
+    "customerName": "consumer2",
+    "items": [
+      {
+        "id": "f3",
+        "title": "Ganko",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_ganko.jpg",
+          "alt": "Ganko"
+        }
+      },
+      {
+        "id": "f2",
+        "title": "Crispy Tofu",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_crispy_tofu.jpg",
+          "alt": "Crispy Tofu"
+        }
+      },
+      {
+        "id": "f8",
+        "title": "Hot Pot",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_hot_pot.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f6",
+        "title": "Combi Mix",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "combis_combi_mix.jpg",
+          "alt": "Combi Mix"
+        }
+      },
+      {
+        "id": "f7",
+        "title": "Pot Chicken",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_pot_chicken.jpg",
+          "alt": "Hot Pot"
+        }
+      }
+    ],
+    "total": 41.7,
+    "status": "pendente",
+    "createdAt": "2027-01-01T16:42:59.482Z"
+  },
+  {
+    "id": "ord-1798821561174",
+    "customerName": "consumer",
+    "items": [
+      {
+        "id": "f10",
+        "title": "Mochi de Matcha",
+        "category": "sobremesa",
+        "price": 4,
+        "image": {
+          "src": "no_photo_15484675.png",
+          "alt": "Mochi de Matcha"
+        }
+      },
+      {
+        "id": "f8",
+        "title": "Hot Pot",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_hot_pot.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f3",
+        "title": "Ganko",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_ganko.jpg",
+          "alt": "Ganko"
+        }
+      }
+    ],
+    "total": 18.4,
+    "status": "entregue",
+    "createdAt": "2027-01-01T16:39:21.074Z"
+  },
+  {
+    "id": "ord-1798821579482",
+    "customerName": "consumer2",
+    "items": [
+      {
+        "id": "f3",
+        "title": "Ganko",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_ganko.jpg",
+          "alt": "Ganko"
+        }
+      },
+      {
+        "id": "f2",
+        "title": "Crispy Tofu",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_crispy_tofu.jpg",
+          "alt": "Crispy Tofu"
+        }
+      },
+      {
+        "id": "f8",
+        "title": "Hot Pot",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_hot_pot.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f6",
+        "title": "Combi Mix",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "combis_combi_mix.jpg",
+          "alt": "Combi Mix"
+        }
+      },
+      {
+        "id": "f7",
+        "title": "Pot Chicken",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_pot_chicken.jpg",
+          "alt": "Hot Pot"
+        }
+      }
+    ],
+    "total": 41.7,
+    "status": "em confecção",
+    "createdAt": "2027-01-01T16:42:59.482Z"
+  },
+  {
+    "id": "ord-1798851561074",
+    "customerName": "consumer",
+    "items": [
+      {
+        "id": "f10",
+        "title": "Mochi de Matcha",
+        "category": "sobremesa",
+        "price": 4,
+        "image": {
+          "src": "no_photo_15484675.png",
+          "alt": "Mochi de Matcha"
+        }
+      },
+      {
+        "id": "f8",
+        "title": "Hot Pot",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_hot_pot.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f3",
+        "title": "Ganko",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_ganko.jpg",
+          "alt": "Ganko"
+        }
+      }
+    ],
+    "total": 18.4,
+    "status": "em confecção",
+    "createdAt": "2027-01-01T16:39:21.074Z"
+  },
+  {
+    "id": "ord-1798871779482",
+    "customerName": "consumer2",
+    "items": [
+      {
+        "id": "f3",
+        "title": "Ganko",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_ganko.jpg",
+          "alt": "Ganko"
+        }
+      },
+      {
+        "id": "f2",
+        "title": "Crispy Tofu",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_crispy_tofu.jpg",
+          "alt": "Crispy Tofu"
+        }
+      },
+      {
+        "id": "f8",
+        "title": "Hot Pot",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_hot_pot.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f6",
+        "title": "Combi Mix",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "combis_combi_mix.jpg",
+          "alt": "Combi Mix"
+        }
+      },
+      {
+        "id": "f7",
+        "title": "Pot Chicken",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_pot_chicken.jpg",
+          "alt": "Hot Pot"
+        }
+      }
+    ],
+    "total": 41.7,
+    "status": "entregue",
+    "createdAt": "2027-01-01T16:42:59.482Z"
+  },
+  {
+    "id": "ord-1799821561074",
+    "customerName": "consumer",
+    "items": [
+      {
+        "id": "f10",
+        "title": "Mochi de Matcha",
+        "category": "sobremesa",
+        "price": 4,
+        "image": {
+          "src": "no_photo_15484675.png",
+          "alt": "Mochi de Matcha"
+        }
+      },
+      {
+        "id": "f8",
+        "title": "Hot Pot",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_hot_pot.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f3",
+        "title": "Ganko",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_ganko.jpg",
+          "alt": "Ganko"
+        }
+      }
+    ],
+    "total": 18.4,
+    "status": "em confecção",
+    "createdAt": "2027-01-01T16:39:21.074Z"
+  },
+  {
+    "id": "ord-1798821779382",
+    "customerName": "consumer2",
+    "items": [
+      {
+        "id": "f3",
+        "title": "Ganko",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_ganko.jpg",
+          "alt": "Ganko"
+        }
+      },
+      {
+        "id": "f2",
+        "title": "Crispy Tofu",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_crispy_tofu.jpg",
+          "alt": "Crispy Tofu"
+        }
+      },
+      {
+        "id": "f8",
+        "title": "Hot Pot",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_hot_pot.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f6",
+        "title": "Combi Mix",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "combis_combi_mix.jpg",
+          "alt": "Combi Mix"
+        }
+      },
+      {
+        "id": "f7",
+        "title": "Pot Chicken",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_pot_chicken.jpg",
+          "alt": "Hot Pot"
+        }
+      }
+    ],
+    "total": 41.7,
+    "status": "pendente",
+    "createdAt": "2027-01-01T16:42:59.482Z"
+  },
+  {
+    "id": "ord-1798821786281",
+    "customerName": "consumer2",
+    "items": [
+      {
+        "id": "f4",
+        "title": "Sopa Miso",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_sopa_miso.jpg",
+          "alt": "Sopa Miso"
+        }
+      },
+      {
+        "id": "f3",
+        "title": "Ganko",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_ganko.jpg",
+          "alt": "Ganko"
+        }
+      },
+      {
+        "id": "f2",
+        "title": "Crispy Tofu",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_crispy_tofu.jpg",
+          "alt": "Crispy Tofu"
+        }
+      },
+      {
+        "id": "f1",
+        "title": "Crispy Chicken",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_crispy_chicken.jpg",
+          "alt": "Crispy Chicken"
+        }
+      }
+    ],
+    "total": 6,
+    "status": "entregue",
+    "createdAt": "2027-01-01T16:43:06.281Z"
+  },
+  {
+    "id": "ord-1798825926570",
+    "customerName": "consumer2",
+    "items": [
+      {
+        "id": "f4",
+        "title": "Sopa Miso",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_sopa_miso.jpg",
+          "alt": "Sopa Miso"
+        }
+      },
+      {
+        "id": "f8",
+        "title": "Hot Pot",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_hot_pot.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f10",
+        "title": "Mochi de Matcha",
+        "category": "sobremesa",
+        "price": 4,
+        "image": {
+          "src": "no_photo_15484675.png",
+          "alt": "Mochi de Matcha"
+        }
+      },
+      {
+        "id": "f-1798825873300",
+        "title": "Sobremesa5",
+        "category": "sobremesa",
+        "price": 3.3,
+        "image": {
+          "src": "sushi_sashimi_niguiri_salmao_braseado.jpg",
+          "alt": "Sobremesa5"
+        }
+      }
+    ],
+    "total": 21.7,
+    "status": "entregue",
+    "createdAt": "2027-01-01T17:52:06.570Z"
+  },
+  {
+    "id": "ord-1798825945665",
+    "customerName": "consumer2",
+    "items": [
+      {
+        "id": "f-1798825873300",
+        "title": "Sobremesa5",
+        "category": "sobremesa",
+        "price": 3.3,
+        "image": {
+          "src": "sushi_sashimi_niguiri_salmao_braseado.jpg",
+          "alt": "Sobremesa5"
+        }
+      },
+      {
+        "id": "f9",
+        "title": "Mochi de Matcha",
+        "category": "sobremesa",
+        "price": 4,
+        "image": {
+          "src": "no_photo_15484675.png",
+          "alt": "Mochi de Matcha"
+        }
+      },
+      {
+        "id": "f5",
+        "title": "Combi Chef",
+        "category": "principal",
+        "price": 15.9,
+        "image": {
+          "src": "combis_combi_chef.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f1",
+        "title": "Crispy Chicken",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_crispy_chicken.jpg",
+          "alt": "Crispy Chicken"
+        }
+      }
+    ],
+    "total": 24.7,
+    "status": "entregue",
+    "createdAt": "2027-01-01T17:52:25.665Z"
+  },
+  {
+    "id": "ord-1798826104179",
+    "customerName": "consumer",
+    "items": [
+      {
+        "id": "f4",
+        "title": "Sopa Miso",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_sopa_miso.jpg",
+          "alt": "Sopa Miso"
+        }
+      },
+      {
+        "id": "f8",
+        "title": "Hot Pot",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_hot_pot.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f-1798825873300",
+        "title": "Sobremesa5",
+        "category": "sobremesa",
+        "price": 3.3,
+        "image": {
+          "src": "sushi_sashimi_niguiri_salmao_braseado.jpg",
+          "alt": "Sobremesa5"
+        }
+      },
+      {
+        "id": "f7",
+        "title": "Pot Chicken",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_pot_chicken.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f11",
+        "title": "Mochi de Matcha",
+        "category": "sobremesa",
+        "price": 4,
+        "image": {
+          "src": "no_photo_15484675.png",
+          "alt": "Mochi de Matcha"
+        }
+      },
+      {
+        "id": "f6",
+        "title": "Combi Mix",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "combis_combi_mix.jpg",
+          "alt": "Combi Mix"
+        }
+      },
+      {
+        "id": "f1",
+        "title": "Crispy Chicken",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_crispy_chicken.jpg",
+          "alt": "Crispy Chicken"
+        }
+      }
+    ],
+    "total": 49,
+    "status": "entregue",
+    "createdAt": "2027-01-01T17:55:04.179Z"
+  },
+  {
+    "id": "ord-1798826118932",
+    "customerName": "consumer",
+    "items": [
+      {
+        "id": "f8",
+        "title": "Hot Pot",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_hot_pot.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f9",
+        "title": "Mochi de Matcha",
+        "category": "sobremesa",
+        "price": 4,
+        "image": {
+          "src": "no_photo_15484675.png",
+          "alt": "Mochi de Matcha"
+        }
+      },
+      {
+        "id": "f-1798825873300",
+        "title": "Sobremesa5",
+        "category": "sobremesa",
+        "price": 3.3,
+        "image": {
+          "src": "sushi_sashimi_niguiri_salmao_braseado.jpg",
+          "alt": "Sobremesa5"
+        }
+      },
+      {
+        "id": "f10",
+        "title": "Mochi de Matcha",
+        "category": "sobremesa",
+        "price": 4,
+        "image": {
+          "src": "no_photo_15484675.png",
+          "alt": "Mochi de Matcha"
+        }
+      },
+      {
+        "id": "f5",
+        "title": "Combi Chef",
+        "category": "principal",
+        "price": 15.9,
+        "image": {
+          "src": "combis_combi_chef.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f7",
+        "title": "Pot Chicken",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "pot_pot_chicken.jpg",
+          "alt": "Hot Pot"
+        }
+      },
+      {
+        "id": "f2",
+        "title": "Crispy Tofu",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_crispy_tofu.jpg",
+          "alt": "Crispy Tofu"
+        }
+      },
+      {
+        "id": "f3",
+        "title": "Ganko",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_ganko.jpg",
+          "alt": "Ganko"
+        }
+      }
+    ],
+    "total": 56,
+    "status": "pendente",
+    "createdAt": "2027-01-01T17:55:18.932Z"
+  }
+]

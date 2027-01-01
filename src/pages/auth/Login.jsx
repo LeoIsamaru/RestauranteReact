@@ -41,6 +41,7 @@ export default function LoginPage() {
             {/* Logins para copy/paste durante testes */}
             <p>owner@mail.pt</p>
             <p>consumer@mail.pt</p>
+            <p>consumer2@mail.pt</p>
             <p>kitchenstaff@mail.pt</p>
         </>
     );

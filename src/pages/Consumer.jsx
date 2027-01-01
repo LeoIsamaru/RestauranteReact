@@ -94,10 +94,11 @@ async function handleCreateOrder(){
         setOrderMessage(data.message||"Pedido efectuado com sucesso!");
         setUserFoods([]);
     }
-    catch(err){
-        setOrderError(err.message||"Erro ao efectuar o pedido!");}
-    finally{setIsSubmitting(false)}
-    }
+    catch (err) {
+        setOrderError(
+            err.message || "Erro ao efetuar o pedido!");
+    } finally {
+        setIsSubmitting(false);    }
 }
 
 
@@ -149,3 +150,4 @@ async function handleCreateOrder(){
         groupByCategory/>
         </div>
     );
+}

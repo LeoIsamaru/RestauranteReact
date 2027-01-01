@@ -19,5 +19,12 @@
     "password": "kitchenstaff@mail.pt",
     "termsAndConditions": true,
     "role": "kitchenstaff"
+  },
+  {
+    "name": "consumer2",
+    "email": "consumer2@mail.pt",
+    "password": "consumer2@mail.pt",
+    "termsAndConditions": true,
+    "role": "consumer"
   }
 ]

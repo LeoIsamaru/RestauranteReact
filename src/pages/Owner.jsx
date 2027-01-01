@@ -172,7 +172,7 @@ export default function Owner() {
 
                 {/* Cartão de com os pedidos atuais  */}
                 <div className="card owner-card shadow-sm h-100">
-                    <div className="card-body">
+                    <div className="card-body owner-card-scroll">
                         <h5 className="card-title mb-3">
                             Estado dos pedidos atuais
                         </h5>
@@ -201,7 +201,7 @@ export default function Owner() {
 
                 {/* Cartão dos últimos pedidos concluidos */}
                 <div className="card owner-card shadow-sm h-100">
-                    <div className="card-body">
+                    <div className="card-body owner-card-scroll">
                         <h5 className="card-title mb-3">
                             Últimos pedidos concluídos
                         </h5>

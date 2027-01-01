@@ -120,6 +120,14 @@ h1, h2, h3, h4 {
   color: var(--ink);
 }
 
+
+.owner-card-scroll {
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+
 /* Utilizador autenticado: nome + role + botão sair */
 .nav-user {
   display: flex;

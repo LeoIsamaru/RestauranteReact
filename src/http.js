@@ -42,7 +42,7 @@ return data;
 
 // Atualizar estados do pedido
 export async function updateOrderStatus(orderId, status){
-  const response = await fetch('ttp://localhost:3000/orders/${orderId}',{
+  const response = await fetch(`http://localhost:3000/orders/${orderId}`,{
       method:"PUT", body: JSON.stringify({status}), headers:{"Content-Type": "application/json"},});
 
     const data = await response.json();
