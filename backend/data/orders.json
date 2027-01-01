@@ -705,5 +705,64 @@
     "total": 56,
     "status": "pendente",
     "createdAt": "2027-01-01T17:55:18.932Z"
+  },
+  {
+    "id": "ord-1798832340471",
+    "customerName": "consumer",
+    "items": [
+      {
+        "id": "f11",
+        "title": "Mochi de Matcha",
+        "category": "sobremesa",
+        "price": 4,
+        "image": {
+          "src": "no_photo_15484675.png",
+          "alt": "Mochi de Matcha"
+        }
+      },
+      {
+        "id": "f-1798825873300",
+        "title": "Sobremesa5",
+        "category": "sobremesa",
+        "price": 3.3,
+        "image": {
+          "src": "sushi_sashimi_niguiri_salmao_braseado.jpg",
+          "alt": "Sobremesa5"
+        }
+      },
+      {
+        "id": "f10",
+        "title": "Mochi de Matcha",
+        "category": "sobremesa",
+        "price": 4,
+        "image": {
+          "src": "no_photo_15484675.png",
+          "alt": "Mochi de Matcha"
+        }
+      },
+      {
+        "id": "f6",
+        "title": "Combi Mix",
+        "category": "principal",
+        "price": 12.9,
+        "image": {
+          "src": "combis_combi_mix.jpg",
+          "alt": "Combi Mix"
+        }
+      },
+      {
+        "id": "f2",
+        "title": "Crispy Tofu",
+        "category": "Entradas",
+        "price": 1.5,
+        "image": {
+          "src": "entradas_crispy_tofu.jpg",
+          "alt": "Crispy Tofu"
+        }
+      }
+    ],
+    "total": 25.700000000000003,
+    "status": "pendente",
+    "createdAt": "2027-01-01T19:39:00.471Z"
   }
 ]
