@@ -158,7 +158,6 @@ async function loadUserOrders() {
 {/* Botão para mostrar os pedidos efetuados pelo user atual.
 Abre como modal, com os detalhes de cada pedido (items, preço total, estado do pedido e data/hora do pedido). */}
                 <button type="button" class="btn btn-primary"  onClick={() => {
-                console.log("Botão clicado!");
                 setShowOrdersModal(true);
                 loadUserOrders();
                     }}
